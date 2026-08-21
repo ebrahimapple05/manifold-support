@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manifold — Support</title>
+<meta name="description" content="Support and contact for Manifold, an app for tracking vehicle modifications from idea to install.">
+<style>
+  :root{
+    --bg-deep:#0A0B0D;
+    --panel:#15181B;
+    --panel-raised:#1C2024;
+    --line:#2A2F34;
+    --line-strong:#3A4046;
+    --text-primary:#ECEEF0;
+    --text-secondary:#8B929A;
+    --text-muted:#565C63;
+    --ignition:#FF6B1A;
+    --telemetry:#33D6E8;
+    --font-display:'Avenir Next','Segoe UI',system-ui,sans-serif;
+    --font-body:system-ui,-apple-system,'Segoe UI',sans-serif;
+    --font-mono:'SF Mono','JetBrains Mono','Roboto Mono',Consolas,monospace;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(120% 50% at 50% -8%, rgba(255,107,26,0.06), transparent 60%),
+      var(--bg-deep);
+    color:var(--text-primary);
+    font-family:var(--font-body);
+    line-height:1.6;
+    padding:0 20px 80px;
+  }
+  .wrap{max-width:660px;margin:0 auto;}
+
+  header{padding:48px 0 36px;border-bottom:1px solid var(--line);margin-bottom:36px;}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:20px;}
+  .mark{width:52px;height:52px;border-radius:13px;background:var(--panel-raised);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  h1{font-family:var(--font-display);font-size:30px;font-weight:700;letter-spacing:-0.01em;margin:0;}
+  .eyebrow{font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:5px;}
+  .lede{color:var(--text-secondary);font-size:15px;margin:0;max-width:52ch;}
+
+  h2{font-family:var(--font-display);font-size:19px;font-weight:700;letter-spacing:-0.005em;margin:40px 0 14px;}
+  p{margin:0 0 14px;color:var(--text-secondary);font-size:15px;}
+  p.primary{color:var(--text-primary);}
+  a{color:var(--telemetry);text-decoration:none;border-bottom:1px solid rgba(51,214,232,0.3);}
+  a:hover{border-bottom-color:var(--telemetry);}
+  a:focus-visible{outline:2px solid var(--ignition);outline-offset:3px;border-radius:2px;}
+
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:12px;}
+  .card h3{font-family:var(--font-display);font-size:15.5px;font-weight:700;margin:0 0 7px;color:var(--text-primary);}
+  .card p{margin:0;font-size:14px;}
+  .card p + p{margin-top:9px;}
+
+  .contact{background:var(--panel);border:1px solid var(--line-strong);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px;}
+  .contact .label{font-family:var(--font-mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);}
+  .contact .email{font-family:var(--font-mono);font-size:17px;font-weight:700;}
+  .contact .note{font-size:13.5px;color:var(--text-secondary);margin-top:4px;}
+
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+  footer .meta{font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-muted);}
+
+  @media (max-width:520px){
+    h1{font-size:25px;}
+    header{padding:36px 0 28px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="mark">
+        <svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="78" r="34" fill="none" stroke="#33D6E8" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 213.6" transform="rotate(-198 60 78)" opacity="0.85"/>
+          <line x1="27" y1="66" x2="33" y2="70" stroke="#FF6B1A" stroke-width="3" stroke-linecap="round"/>
+          <line x1="93" y1="66" x2="87" y2="70" stroke="#FF6B1A" stroke-width="3" stroke-linecap="round"/>
+          <rect x="16" y="58" width="88" height="14" rx="7" fill="#FF6B1A"/>
+          <path d="M40,58 L46,40 Q50,36 56,36 L72,36 Q78,36 80,40 L86,58 Z" fill="#FF6B1A"/>
+          <circle cx="34" cy="72" r="10" fill="#1C2024"/>
+          <circle cx="34" cy="72" r="10" fill="none" stroke="#33D6E8" stroke-width="2.5"/>
+          <circle cx="90" cy="72" r="10" fill="#1C2024"/>
+          <circle cx="90" cy="72" r="10" fill="none" stroke="#33D6E8" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <div>
+        <div class="eyebrow">Support</div>
+        <h1>Manifold</h1>
+      </div>
+    </div>
+    <p class="lede">Track every mod on your car, from first idea through install — parts, costs, links, and build photos, all in one place.</p>
+  </header>
+
+  <h2>Get in touch</h2>
+  <p>Questions, bugs, or feature requests all go to the same place. Include your device and iOS or Android version if you're reporting something broken — it makes it much faster to track down.</p>
+
+  <div class="contact">
+    <div class="label">Email</div>
+    <div class="email">ebrahimapple05@gmail.com</div>
+    <div class="note">Expect a reply within a few days. Manifold is built and maintained by one person.</div>
+  </div>
+
+  <h2>Common questions</h2>
+
+  <div class="card">
+    <h3>Do I need an account to use Manifold?</h3>
+    <p>No. The app works immediately on first launch — no signup, no email required. Your data syncs to the cloud automatically and is tied to your device.</p>
+  </div>
+
+  <div class="card">
+    <h3>What happens to my data if I lose my phone?</h3>
+    <p>Without backing up your account, data tied to a device-only account can't be recovered if the device is lost or the app is reinstalled.</p>
+    <p>You can back up at any time from the Account tab, using an email address, Sign in with Apple, or Google. This attaches credentials to your existing data — nothing is lost or reset in the process.</p>
+  </div>
+
+  <div class="card">
+    <h3>I deleted a mod by mistake. Can I get it back?</h3>
+    <p>Yes. Deleted mods and vehicles move to Recently Deleted, reachable from the Garage screen, and can be restored for 90 days. After 90 days they're permanently removed.</p>
+  </div>
+
+  <div class="card">
+    <h3>How is cost calculated?</h3>
+    <p>A mod's actual cost adds up parts marked Ordered/Purchased or Received, plus labor cost when the install type is set to Shop. Parts still marked Planned or Cancelled aren't counted.</p>
+    <p>A vehicle's purchase price, if you enter one, is kept separate and never included in build totals.</p>
+  </div>
+
+  <div class="card">
+    <h3>My car isn't in the vehicle list.</h3>
+    <p>Choose "My car isn't listed" when adding a vehicle and enter the details manually. The built-in catalog covers common platforms and grows over time.</p>
+  </div>
+
+  <div class="card">
+    <h3>Can I use Manifold on more than one device?</h3>
+    <p>Yes, once you've backed up your account. Sign in with the same method on another device and your garage syncs across both.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>Manifold stores your garage data so it syncs across your devices. It isn't sold, shared, or used for advertising. Full details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>
+    <span class="meta">Manifold</span>
+    <span class="meta"><a href="privacy.html">Privacy policy</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
